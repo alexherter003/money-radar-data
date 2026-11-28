@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "https://www.mydealz.de/deals/300eur-pramien-fur-bedingungslos-kostenloses-girokonto-openbanksantander-uber-reebate-2876977",
+   "titel": "300€ Prämien für bedingungslos kostenloses Girokonto [openbank/Santander über reebate]",
+   "link": "https://www.mydealz.de/deals/300eur-pramien-fur-bedingungslos-kostenloses-girokonto-openbanksantander-uber-reebate-2876977",
+   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
+   "bereich": "privat",
+   "prioritaet": 1,
+   "score": 8,
+   "kategorie": "Bankprämie",
+   "rechtsAmpel": "gelb",
+   "nettoBest": 300,
+   "frist": null,
+   "thema": "Geld",
+   "nutzen": null,
+   "gefunden": "2026-11-28T18:50:08+00:00",
+   "gepusht": "2026-11-20T11:19:24+00:00",
+   "rid": "460468c46703"
+  },
+  {
    "id": "https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation",
    "titel": "Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation",
    "link": "https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation",
@@ -721,24 +739,6 @@
    "rid": "b6e76b7c7870"
   },
   {
-   "id": "https://www.mydealz.de/deals/300eur-pramien-fur-bedingungslos-kostenloses-girokonto-openbanksantander-uber-reebate-2876977",
-   "titel": "300€ Prämien für bedingungslos kostenloses Girokonto [openbank/Santander über reebate]",
-   "link": "https://www.mydealz.de/deals/300eur-pramien-fur-bedingungslos-kostenloses-girokonto-openbanksantander-uber-reebate-2876977",
-   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
-   "bereich": "privat",
-   "prioritaet": 1,
-   "score": 8,
-   "kategorie": "Bankprämie",
-   "rechtsAmpel": "gelb",
-   "nettoBest": 300,
-   "frist": null,
-   "thema": "Geld",
-   "nutzen": null,
-   "gefunden": "2026-11-20T11:19:24+00:00",
-   "gepusht": "2026-11-20T11:19:24+00:00",
-   "rid": "460468c46703"
-  },
-  {
    "id": "https://www.mydealz.de/deals/comdirect-kwk-auf-75eur-angehoben-2864762",
    "titel": "[Comdirect] KwK auf 75€ angehoben",
    "link": "https://www.mydealz.de/deals/comdirect-kwk-auf-75eur-angehoben-2864762",
@@ -1028,6 +1028,42 @@
   }
  ],
  "wissen": [
+  {
+   "id": "https://www.yeswehack.com/en/blog/auth-bypass-wordpress-azure-plugin",
+   "titel": "Critical auth bypass in WordPress Azure AD SSO plugin due to missing OIDC id_token validation",
+   "link": "https://www.yeswehack.com/en/blog/auth-bypass-wordpress-azure-plugin",
+   "quelle": "YesWeHack Blog (Bug Bounty)",
+   "bereich": "business",
+   "prioritaet": 2,
+   "score": 4,
+   "kategorie": "Fachwissen",
+   "rechtsAmpel": "grün",
+   "nettoBest": null,
+   "frist": null,
+   "thema": "Sonstiges",
+   "nutzen": 3,
+   "gefunden": "2026-11-28T18:50:08+00:00",
+   "gepusht": null,
+   "rid": "f7234cd5066e"
+  },
+  {
+   "id": "https://www.yeswehack.com/en/blog/dojo-challenge-solution-49",
+   "titel": "Dojo challenge #49 Secret Manager solution",
+   "link": "https://www.yeswehack.com/en/blog/dojo-challenge-solution-49",
+   "quelle": "YesWeHack Blog (Bug Bounty)",
+   "bereich": "business",
+   "prioritaet": 2,
+   "score": 3,
+   "kategorie": "Lernen",
+   "rechtsAmpel": "grün",
+   "nettoBest": null,
+   "frist": null,
+   "thema": "Sonstiges",
+   "nutzen": 3,
+   "gefunden": "2026-11-28T18:50:08+00:00",
+   "gepusht": null,
+   "rid": "25bc9ae84d26"
+  },
   {
    "id": "https://www.microsoft.com/en-us/power-platform/blog/?p=135681",
    "titel": "Turn AI ambition into real business value with Power Platform",
@@ -2071,42 +2107,6 @@
    "gefunden": "2026-11-25T02:14:37+00:00",
    "gepusht": null,
    "rid": "8c2b300a175e"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/power-platform/blog/?p=134999",
-   "titel": "What’s new in Power Platform: September 2026 feature update",
-   "link": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-september-2026-feature-update/",
-   "quelle": "Microsoft Power Automate Blog",
-   "bereich": "business",
-   "prioritaet": 2,
-   "score": 5,
-   "kategorie": "Info",
-   "rechtsAmpel": "grün",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "Power Platform",
-   "nutzen": 4,
-   "gefunden": "2026-11-25T02:14:37+00:00",
-   "gepusht": null,
-   "rid": "137f028cf62e"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/?post_type=copilot&p=8289",
-   "titel": "New and improved: GitHub Copilot harness, agent skills, and richer context",
-   "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-github-copilot-harness-agent-skills-and-richer-context/",
-   "quelle": "Microsoft Copilot Studio Blog",
-   "bereich": "business",
-   "prioritaet": 2,
-   "score": 5,
-   "kategorie": "Info",
-   "rechtsAmpel": "grün",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "KI & Agenten",
-   "nutzen": 4,
-   "gefunden": "2026-11-25T02:14:37+00:00",
-   "gepusht": null,
-   "rid": "5c6a6fcabcfa"
   }
  ]
 }
