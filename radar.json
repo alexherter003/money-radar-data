@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "https://www.mydealz.de/deals/credit-agricole-savings-festgeld-35-200eur-pramie-2877399",
+   "titel": "[CA Savings] Festgeld 3,5% 1 Jahr + 200€ ab 50T€",
+   "link": "https://www.mydealz.de/deals/credit-agricole-savings-festgeld-35-200eur-pramie-2877399",
+   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
+   "bereich": "privat",
+   "prioritaet": 1,
+   "score": 7,
+   "kategorie": "Bankprämie",
+   "rechtsAmpel": "gelb",
+   "nettoBest": 200,
+   "frist": null,
+   "thema": "Geld",
+   "nutzen": null,
+   "gefunden": "2026-11-29T00:26:52+00:00",
+   "gepusht": null,
+   "rid": "46e4e7cfb715"
+  },
+  {
+   "id": "https://www.mydealz.de/deals/allianz-direct-hausrat-privathaftpflichtversicherung-10-kfz-versicherung-bis-50-kwk-50eur-2884809",
+   "titel": "109° - Allianz direct: Hausrat-, Privathaftpflichtversicherung 10% + 50€ Prämie",
+   "link": "https://www.mydealz.de/deals/allianz-direct-hausrat-privathaftpflichtversicherung-10-kfz-versicherung-bis-50-kwk-50eur-2884809",
+   "quelle": "mydealz – Hot Deals",
+   "bereich": "privat",
+   "prioritaet": 2,
+   "score": 6,
+   "kategorie": "Deal",
+   "rechtsAmpel": "gelb",
+   "nettoBest": 50,
+   "frist": null,
+   "thema": "Geld",
+   "nutzen": null,
+   "gefunden": "2026-11-29T00:26:52+00:00",
+   "gepusht": null,
+   "rid": "255f06d136b5"
+  },
+  {
    "id": "https://www.mydealz.de/deals/300eur-pramien-fur-bedingungslos-kostenloses-girokonto-openbanksantander-uber-reebate-2876977",
    "titel": "300€ Prämien für bedingungslos kostenloses Girokonto [openbank/Santander über reebate]",
    "link": "https://www.mydealz.de/deals/300eur-pramien-fur-bedingungslos-kostenloses-girokonto-openbanksantander-uber-reebate-2876977",
@@ -703,24 +739,6 @@
    "rid": "6b94b9db5460"
   },
   {
-   "id": "https://www.mydealz.de/deals/credit-agricole-savings-festgeld-35-200eur-pramie-2877399",
-   "titel": "CA Savings Festgeld 3,5% für 12M + 200€ ab 50T€ ≙ 3,9% p.a.",
-   "link": "https://www.mydealz.de/deals/credit-agricole-savings-festgeld-35-200eur-pramie-2877399",
-   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
-   "bereich": "privat",
-   "prioritaet": 1,
-   "score": 7,
-   "kategorie": "Bankprämie",
-   "rechtsAmpel": "gelb",
-   "nettoBest": 200,
-   "frist": "2026-11-30",
-   "thema": "Geld",
-   "nutzen": null,
-   "gefunden": "2026-11-20T19:59:21+00:00",
-   "gepusht": null,
-   "rid": "46e4e7cfb715"
-  },
-  {
    "id": "https://www.mydealz.de/deals/revolut-business-800-eur-kwk-pramie-personalisiert-2869968",
    "titel": "Revolut Business bis zu 900 € KwK-Prämie (personalisiert)",
    "link": "https://www.mydealz.de/deals/revolut-business-800-eur-kwk-pramie-personalisiert-2869968",
@@ -1028,6 +1046,42 @@
   }
  ],
  "wissen": [
+  {
+   "id": "https://www.yeswehack.com/en/blog/pwn-for-fun-pypi-sanitize-filename",
+   "titel": "Pwn for fun: path traversal bypass using NFKD in sanitize-filename on PyPI",
+   "link": "https://www.yeswehack.com/en/blog/pwn-for-fun-pypi-sanitize-filename",
+   "quelle": "YesWeHack Blog (Bug Bounty)",
+   "bereich": "business",
+   "prioritaet": 2,
+   "score": 4,
+   "kategorie": "Lernen",
+   "rechtsAmpel": "grün",
+   "nettoBest": null,
+   "frist": null,
+   "thema": "Sonstiges",
+   "nutzen": 3,
+   "gefunden": "2026-11-29T00:26:52+00:00",
+   "gepusht": null,
+   "rid": "b4067446d195"
+  },
+  {
+   "id": "https://www.yeswehack.com/en/blog/fraction-pentest-asia-telco-story",
+   "titel": "‘A fraction of the pentest cost’: Lessons from an Asian telco’s Bug Bounty success",
+   "link": "https://www.yeswehack.com/en/blog/fraction-pentest-asia-telco-story",
+   "quelle": "YesWeHack Blog (Bug Bounty)",
+   "bereich": "business",
+   "prioritaet": 2,
+   "score": 4,
+   "kategorie": "Lernen",
+   "rechtsAmpel": "grün",
+   "nettoBest": null,
+   "frist": null,
+   "thema": "Pre-Sales",
+   "nutzen": 3,
+   "gefunden": "2026-11-29T00:26:52+00:00",
+   "gepusht": null,
+   "rid": "a49202ae2d26"
+  },
   {
    "id": "https://www.yeswehack.com/en/blog/auth-bypass-wordpress-azure-plugin",
    "titel": "Critical auth bypass in WordPress Azure AD SSO plugin due to missing OIDC id_token validation",
@@ -2071,42 +2125,6 @@
    "gefunden": "2026-11-25T12:35:12+00:00",
    "gepusht": null,
    "rid": "5d4bac881aa0"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/power-platform/blog/?p=135388",
-   "titel": "From one prompt to a governed Dataverse app: the Dataverse plugin lands in Copilot Cowork",
-   "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/28/dataverse-plugin-copilot-cowork/",
-   "quelle": "Microsoft Power Platform Blog",
-   "bereich": "business",
-   "prioritaet": 2,
-   "score": 5,
-   "kategorie": "Info",
-   "rechtsAmpel": "grün",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "Power Platform",
-   "nutzen": 5,
-   "gefunden": "2026-11-25T02:14:37+00:00",
-   "gepusht": null,
-   "rid": "5a3ff8788438"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/?post_type=copilot&p=8383",
-   "titel": "Build apps in Copilot Cowork and Copilot Studio",
-   "link": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
-   "quelle": "Microsoft Copilot Studio Blog",
-   "bereich": "business",
-   "prioritaet": 2,
-   "score": 5,
-   "kategorie": "Info",
-   "rechtsAmpel": "grün",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "Copilot Studio",
-   "nutzen": 4,
-   "gefunden": "2026-11-25T02:14:37+00:00",
-   "gepusht": null,
-   "rid": "8c2b300a175e"
   }
  ]
 }
