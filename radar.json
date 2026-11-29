@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "https://www.mydealz.de/deals/bestandskunden-1822direkt-girodirekt-pramie-bis-zu-300-eur-200100eur-2885391",
+   "titel": "(Bestandskunden ohne Girokonto) 1822direkt GiroDirekt Prämie bis zu 300 € (200+100€)",
+   "link": "https://www.mydealz.de/deals/bestandskunden-1822direkt-girodirekt-pramie-bis-zu-300-eur-200100eur-2885391",
+   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
+   "bereich": "privat",
+   "prioritaet": 1,
+   "score": 8,
+   "kategorie": "Bankprämie",
+   "rechtsAmpel": "gelb",
+   "nettoBest": 200,
+   "frist": "2026-12-07",
+   "thema": "Geld",
+   "nutzen": null,
+   "gefunden": "2026-11-29T17:40:12+00:00",
+   "gepusht": "2026-11-29T17:40:12+00:00",
+   "rid": "e75ad92096f0"
+  },
+  {
+   "id": "https://www.mydealz.de/deals/ergo-altersvorsorge-reform-50-eur-early-bird-pramie-beim-abschluss-eines-altersvorsorgevertrags-forder-depot-oder-invest-2885327",
+   "titel": "ERGO Altersvorsorge-Reform: 50 € Early-Bird-Prämie beim Abschluss eines Altersvorsorgevertrags (Förder-Depot oder Invest)",
+   "link": "https://www.mydealz.de/deals/ergo-altersvorsorge-reform-50-eur-early-bird-pramie-beim-abschluss-eines-altersvorsorgevertrags-forder-depot-oder-invest-2885327",
+   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
+   "bereich": "privat",
+   "prioritaet": 1,
+   "score": 6,
+   "kategorie": "Bankprämie",
+   "rechtsAmpel": "gelb",
+   "nettoBest": 50,
+   "frist": null,
+   "thema": "Geld",
+   "nutzen": null,
+   "gefunden": "2026-11-29T17:40:12+00:00",
+   "gepusht": null,
+   "rid": "df0d3e2bbf1c"
+  },
+  {
    "id": "https://www.mydealz.de/deals/credit-agricole-savings-festgeld-35-200eur-pramie-2877399",
    "titel": "[CA Savings] Festgeld 3,5% 1 Jahr + 200€ ab 50T€",
    "link": "https://www.mydealz.de/deals/credit-agricole-savings-festgeld-35-200eur-pramie-2877399",
@@ -1007,27 +1043,27 @@
    "gefunden": "2026-11-16T01:50:04+00:00",
    "gepusht": null,
    "rid": "10bf784aaddf"
-  },
-  {
-   "id": "https://www.mydealz.de/deals/deutsche-bank-200-eur-pramie-fur-girokonto-neukunden-2871860",
-   "titel": "Deutsche Bank: 200 € Prämie für Girokonto-Neukunden",
-   "link": "https://www.mydealz.de/deals/deutsche-bank-200-eur-pramie-fur-girokonto-neukunden-2871860",
-   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
-   "bereich": "privat",
-   "prioritaet": 1,
-   "score": 9,
-   "kategorie": "Bankprämie",
-   "rechtsAmpel": "gelb",
-   "nettoBest": 200,
-   "frist": null,
-   "thema": "Geld",
-   "nutzen": null,
-   "gefunden": "2026-11-15T16:58:07+00:00",
-   "gepusht": "2026-11-15T16:58:07+00:00",
-   "rid": "7e4f627c969a"
   }
  ],
  "wissen": [
+  {
+   "id": "https://www.yeswehack.com/en/blog/recon-series-recap-reconnaissance-footprinting",
+   "titel": "Recon series recap: The ultimate guide to Bug Bounty reconnaissance and footprinting",
+   "link": "https://www.yeswehack.com/en/blog/recon-series-recap-reconnaissance-footprinting",
+   "quelle": "YesWeHack Blog (Bug Bounty)",
+   "bereich": "business",
+   "prioritaet": 2,
+   "score": 4,
+   "kategorie": "Lernen",
+   "rechtsAmpel": "grün",
+   "nettoBest": null,
+   "frist": null,
+   "thema": "Sonstiges",
+   "nutzen": 3,
+   "gefunden": "2026-11-29T17:40:12+00:00",
+   "gepusht": null,
+   "rid": "2622e2623d62"
+  },
   {
    "id": "https://www.yeswehack.com/en/blog/pwn-for-fun-pypi-sanitize-filename",
    "titel": "Pwn for fun: path traversal bypass using NFKD in sanitize-filename on PyPI",
@@ -2089,24 +2125,6 @@
    "gefunden": "2026-11-25T12:35:12+00:00",
    "gepusht": null,
    "rid": "c179f75d1694"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/copilot/blog/?p=282436",
-   "titel": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
-   "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
-   "quelle": "Microsoft 365 / Copilot Blog",
-   "bereich": "business",
-   "prioritaet": 2,
-   "score": 3,
-   "kategorie": "Info",
-   "rechtsAmpel": "grün",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "KI & Agenten",
-   "nutzen": 3,
-   "gefunden": "2026-11-25T12:35:12+00:00",
-   "gepusht": null,
-   "rid": "5d4bac881aa0"
   }
  ]
 }
