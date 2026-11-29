@@ -1047,6 +1047,24 @@
  ],
  "wissen": [
   {
+   "id": "https://www.microsoft.com/en-us/power-platform/blog/?p=135742",
+   "titel": "Discover and review Power Pages sites with Power Platform inventory (public preview)",
+   "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/",
+   "quelle": "Microsoft Power Platform Blog",
+   "bereich": "business",
+   "prioritaet": 2,
+   "score": 5,
+   "kategorie": "Info",
+   "rechtsAmpel": "grün",
+   "nettoBest": null,
+   "frist": null,
+   "thema": "Power Platform",
+   "nutzen": 4,
+   "gefunden": "2026-11-29T23:58:17+00:00",
+   "gepusht": null,
+   "rid": "3f52064b26d9"
+  },
+  {
    "id": "https://www.yeswehack.com/en/blog/recon-series-recap-reconnaissance-footprinting",
    "titel": "Recon series recap: The ultimate guide to Bug Bounty reconnaissance and footprinting",
    "link": "https://www.yeswehack.com/en/blog/recon-series-recap-reconnaissance-footprinting",
@@ -2107,24 +2125,6 @@
    "gefunden": "2026-11-25T12:35:12+00:00",
    "gepusht": null,
    "rid": "70746d6279db"
-  },
-  {
-   "id": "https://www.microsoft.com/en-us/copilot/blog/?p=282498",
-   "titel": "What AI at work really costs",
-   "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
-   "quelle": "Microsoft 365 / Copilot Blog",
-   "bereich": "business",
-   "prioritaet": 2,
-   "score": 4,
-   "kategorie": "Fachwissen",
-   "rechtsAmpel": "grün",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "KI & Agenten",
-   "nutzen": 3,
-   "gefunden": "2026-11-25T12:35:12+00:00",
-   "gepusht": null,
-   "rid": "c179f75d1694"
   }
  ]
 }
