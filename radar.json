@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "https://www.mydealz.de/deals/1822-direkt-girokonto-mit-200eur-bzw-300eur-pramie-bei-kontowechsel-2886306",
+   "titel": "1822 direkt Girokonto mit 200€ bzw. 300€ Prämie bei Kontowechsel",
+   "link": "https://www.mydealz.de/deals/1822-direkt-girokonto-mit-200eur-bzw-300eur-pramie-bei-kontowechsel-2886306",
+   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
+   "bereich": "privat",
+   "prioritaet": 1,
+   "score": 8,
+   "kategorie": "Bankprämie",
+   "rechtsAmpel": "gelb",
+   "nettoBest": 300,
+   "frist": null,
+   "thema": "Geld",
+   "nutzen": null,
+   "gefunden": "2026-11-30T21:13:22+00:00",
+   "gepusht": null,
+   "rid": "dfb0e68852f2"
+  },
+  {
    "id": "https://www.mydealz.de/deals/bestandskunden-1822direkt-girodirekt-pramie-bis-zu-300-eur-200100eur-2885391",
    "titel": "(Bestandskunden ohne Girokonto) 1822direkt GiroDirekt Prämie bis zu 300 € (200+100€)",
    "link": "https://www.mydealz.de/deals/bestandskunden-1822direkt-girodirekt-pramie-bis-zu-300-eur-200100eur-2885391",
@@ -971,42 +989,6 @@
    "gefunden": "2026-11-17T13:06:05+00:00",
    "gepusht": null,
    "rid": "78c3e8375b7e"
-  },
-  {
-   "id": "https://www.doctorofcredit.com/?p=268768?d=20261116",
-   "titel": "ClearStreet: Deposit $5,000 & Receive $250 Bonus",
-   "link": "https://www.doctorofcredit.com/clearstreet-deposit-5000-receive-250-bonus/",
-   "quelle": "Doctor of Credit",
-   "bereich": "privat",
-   "prioritaet": 2,
-   "score": 7,
-   "kategorie": "Bankprämie",
-   "rechtsAmpel": "gelb",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "Geld",
-   "nutzen": null,
-   "gefunden": "2026-11-16T20:17:59+00:00",
-   "gepusht": null,
-   "rid": "12f318c0188a"
-  },
-  {
-   "id": "https://www.mydealz.de/deals/volkswagen-bank-35-pa-tagesgeld-fur-6-monate-2872378",
-   "titel": "Volkswagen Bank 3,5 % p.a. Tagesgeld für 6 Monate",
-   "link": "https://www.mydealz.de/deals/volkswagen-bank-35-pa-tagesgeld-fur-6-monate-2872378",
-   "quelle": "mydealz – Bank (Konto-/Neukundenprämien)",
-   "bereich": "privat",
-   "prioritaet": 1,
-   "score": 6,
-   "kategorie": "Bankprämie",
-   "rechtsAmpel": "grün",
-   "nettoBest": null,
-   "frist": null,
-   "thema": "Geld",
-   "nutzen": null,
-   "gefunden": "2026-11-16T09:26:53+00:00",
-   "gepusht": null,
-   "rid": "108354f84eb6"
   }
  ],
  "wissen": [
